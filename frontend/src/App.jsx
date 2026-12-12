@@ -1,6 +1,8 @@
 
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 import LoginPage from './pages/auth/LoginPage'
+import AdminLayout from './layouts/AdminLayout'
+import AdminDashboard from './pages/admin/AdminDashboard'
 
 function App() {
   return (
@@ -8,6 +10,15 @@ function App() {
       <Routes>
         <Route path="/" element={<LoginPage />} />
         <Route path="/login" element={<LoginPage />} />
+
+        <Route path="/admin" element={<AdminLayout />}>
+          <Route
+            index
+            element={<Navigate to="dashboard" replace />}
+          />
+          <Route path="dashboard" element={<AdminDashboard />} />
+        </Route>
+
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
