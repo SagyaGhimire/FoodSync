@@ -1,0 +1,387 @@
+
+.restaurant-management {
+  width: 100%;
+  color: #37343a;
+}
+
+.restaurant-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin: 0 0 18px;
+}
+
+.restaurant-stat-card {
+  min-height: 68px;
+  padding: 14px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7px;
+  background: #fff;
+  border: 1px solid #e9e5e1;
+  border-radius: 10px;
+}
+
+.restaurant-stat-card span {
+  color: #716c70;
+  font-size: 11px;
+}
+
+.restaurant-stat-card strong {
+  color: #39343a;
+  font-size: 23px;
+  line-height: 1;
+}
+
+.restaurant-stat-card .restaurant-approved-number {
+  color: #344b3b;
+}
+
+.restaurant-stat-card .restaurant-pending-number {
+  color: #78602d;
+}
+
+.restaurant-stat-card .restaurant-suspended-number {
+  color: #b33d46;
+}
+
+.restaurant-table-card {
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e8e4df;
+  border-radius: 11px;
+}
+
+.restaurant-filter-bar {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) 145px 145px 110px;
+  gap: 9px;
+  padding: 14px;
+  background: #fff;
+}
+
+.restaurant-search-field {
+  height: 36px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  border: 1px solid #d9d6d2;
+  border-radius: 7px;
+  background: #fbfaf8;
+}
+
+.restaurant-search-field span {
+  color: #686268;
+  font-size: 19px;
+}
+
+.restaurant-search-field input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #39343a;
+  font-size: 11px;
+}
+
+.restaurant-filter-bar select {
+  width: 100%;
+  height: 36px;
+  padding: 0 9px;
+  border: 1px solid #d9d6d2;
+  border-radius: 7px;
+  outline: none;
+  background: #fbfaf8;
+  color: #514b50;
+  font-size: 10px;
+}
+
+.restaurant-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.restaurants-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.restaurants-table thead {
+  background: #f6f5f3;
+}
+
+.restaurants-table th {
+  padding: 13px 10px;
+  color: #5e585d;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.restaurants-table td {
+  padding: 12px 10px;
+  border-top: 1px solid #eeeae7;
+  color: #777178;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.restaurants-table tbody tr:hover {
+  background: #fcfbfa;
+}
+
+.restaurants-table .restaurant-name-cell {
+  color: #353136;
+  font-weight: 600;
+}
+
+.restaurant-status {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.restaurant-status-approved,
+.restaurant-account-active {
+  color: #38623e;
+  background: #e4f3df;
+}
+
+.restaurant-status-pending,
+.restaurant-account-pending {
+  color: #80612a;
+  background: #fff1d8;
+}
+
+.restaurant-account-suspended {
+  color: #963f46;
+  background: #fbe9e8;
+}
+
+.restaurant-details-btn,
+.restaurant-review-btn {
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 7px;
+  background: #663d58;
+  color: #fff;
+  font-size: 9px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.restaurant-details-btn:hover,
+.restaurant-review-btn:hover {
+  background: #7a4b6a;
+}
+
+.restaurant-table-footer {
+  min-height: 45px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid #eeeae7;
+  color: #89838a;
+  font-size: 10px;
+}
+
+.restaurant-table-footer button {
+  padding: 6px 10px;
+  border: 1px solid #ddd8d4;
+  border-radius: 7px;
+  background: #fff;
+  color: #625a61;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.restaurant-empty-state {
+  padding: 30px !important;
+  text-align: center;
+  color: #817b80 !important;
+}
+
+.restaurant-empty-state button {
+  display: block;
+  margin: 10px auto 0;
+  border: 0;
+  background: transparent;
+  color: #663d58;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.restaurant-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(35, 27, 33, 0.48);
+}
+
+.restaurant-modal {
+  width: min(100%, 480px);
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 13px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.16);
+}
+
+.restaurant-modal-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.restaurant-modal-heading h2 {
+  margin: 0 0 5px;
+  color: #403640;
+  font-size: 19px;
+}
+
+.restaurant-modal-heading p {
+  margin: 0;
+  color: #8b8389;
+  font-size: 12px;
+}
+
+.restaurant-modal-heading > button {
+  border: 0;
+  background: transparent;
+  color: #6c626a;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.restaurant-detail-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.restaurant-detail-list div {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 11px 0;
+  border-bottom: 1px solid #eeeae7;
+  font-size: 12px;
+}
+
+.restaurant-detail-list span {
+  color: #89818a;
+}
+
+.restaurant-detail-list strong {
+  color: #443d44;
+  font-weight: 600;
+  text-align: right;
+}
+
+.restaurant-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 9px;
+  margin-top: 22px;
+}
+
+.restaurant-modal-actions button {
+  min-height: 36px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.restaurant-approve-btn {
+  color: #38623e;
+  background: #e4f3df;
+}
+
+.restaurant-suspend-btn {
+  color: #963f46;
+  background: #fbe9e8;
+}
+
+.restaurant-reactivate-btn {
+  color: #3e6076;
+  background: #eaf2f8;
+}
+
+.restaurant-close-btn {
+  color: #625a61;
+  background: #f3f0f1;
+}
+
+@media (max-width: 1100px) {
+  .restaurant-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .restaurant-filter-bar {
+    grid-template-columns: minmax(180px, 1fr) 1fr 1fr;
+  }
+
+  .restaurant-filter-bar select:last-child {
+    grid-column: 2 / 4;
+  }
+}
+
+@media (max-width: 760px) {
+  .restaurant-filter-bar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .restaurant-search-field {
+    grid-column: 1 / -1;
+  }
+
+  .restaurant-filter-bar select:last-child {
+    grid-column: auto;
+  }
+
+  .restaurants-table {
+    min-width: 850px;
+  }
+}
+
+@media (max-width: 480px) {
+  .restaurant-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .restaurant-filter-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .restaurant-search-field,
+  .restaurant-filter-bar select:last-child {
+    grid-column: auto;
+  }
+
+  .restaurant-table-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .restaurant-modal {
+    padding: 18px;
+  }
+}
