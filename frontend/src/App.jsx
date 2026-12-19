@@ -5,6 +5,8 @@ import AdminLayout from './layouts/AdminLayout'
 import AdminDashboard from './pages/admin/AdminDashboard'
 import UserManagement from "./pages/admin/UserManagement";  
 import RestaurantManagement from "./pages/admin/RestaurantManagement";
+import RecipientOrganisationManagement from "./pages/admin/RecipientOrganisationManagement";
+import DonationManagement from "./pages/admin/DonationManagement";
 function App() {
   return (
     <BrowserRouter>
@@ -20,6 +22,8 @@ function App() {
           <Route path="dashboard" element={<AdminDashboard />} />
           <Route path="users" element={<UserManagement />} />
           <Route path="restaurants" element={<RestaurantManagement />} />
+          <Route path="organisations" element={<RecipientOrganisationManagement />} />
+          <Route path="donations" element={<DonationManagement />} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
