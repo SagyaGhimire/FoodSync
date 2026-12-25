@@ -1,0 +1,349 @@
+
+.system-settings-page {
+  width: 100%;
+  max-width: 590px;
+  color: #39343a;
+}
+
+.system-settings-page > form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.settings-card {
+  width: 100%;
+  padding: 17px;
+  background: #fff;
+  border: 1px solid #e9e5e1;
+  border-radius: 11px;
+}
+
+.settings-card h3 {
+  margin: 0 0 15px;
+  color: #403940;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.settings-general-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.settings-field label {
+  color: #514b50;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.settings-field input,
+.settings-field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid #d9d6d2;
+  border-radius: 7px;
+  outline: none;
+  background: #faf9f6;
+  color: #514b50;
+  font-family: inherit;
+  font-size: 10px;
+  transition: border-color 0.2s ease;
+}
+
+.settings-field input {
+  height: 34px;
+}
+
+.settings-field textarea {
+  min-height: 43px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.settings-field input:focus,
+.settings-field textarea:focus {
+  border-color: #8b627d;
+}
+
+.settings-description-field {
+  margin-top: 12px;
+}
+
+.active-session-box {
+  min-height: 55px;
+  padding: 10px 11px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border: 1px solid #eeeae7;
+  border-radius: 8px;
+  background: #faf9f6;
+}
+
+.active-session-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.active-session-info strong {
+  color: #514b50;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.active-session-info span {
+  color: #817b80;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.session-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.session-actions button {
+  padding: 7px 10px;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.change-password-button {
+  border: 1px solid #ded9d5;
+  background: #fff;
+  color: #514b50;
+}
+
+.settings-logout-button {
+  border: 1px solid #f5e5e2;
+  background: #fff2ef;
+  color: #93443d;
+}
+
+.session-actions button:hover {
+  opacity: 0.8;
+}
+
+.notification-settings-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.notification-preference-row {
+  min-height: 35px;
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px solid #eeeae7;
+  border-radius: 7px;
+  background: #faf9f6;
+}
+
+.notification-preference-row + .notification-preference-row {
+  margin-top: 8px;
+}
+
+.notification-preference-row label {
+  color: #625b61;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.notification-preference-row input {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  margin: 0;
+  accent-color: #663d58;
+  cursor: pointer;
+}
+
+.platform-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.platform-info-grid p,
+.platform-technology {
+  margin: 0;
+  color: #817b80;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.platform-info-grid strong {
+  color: #514b50;
+  font-weight: 600;
+}
+
+.platform-technology {
+  margin-top: 9px;
+}
+
+.settings-save-area {
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.settings-save-success,
+.settings-save-error {
+  font-size: 10px;
+}
+
+.settings-save-success {
+  color: #52764e;
+}
+
+.settings-save-error {
+  color: #a33f3f;
+}
+
+.save-settings-button,
+.password-submit-button {
+  padding: 9px 15px;
+  border: 1px solid #663d58;
+  border-radius: 7px;
+  background: #663d58;
+  color: #fff;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-settings-button:hover,
+.password-submit-button:hover {
+  background: #553149;
+}
+
+.password-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: rgba(35, 27, 33, 0.45);
+}
+
+.password-modal {
+  width: 100%;
+  max-width: 390px;
+  padding: 20px;
+  border: 1px solid #e9e5e1;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+.password-modal-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.password-modal-heading h3 {
+  margin: 0;
+  color: #403940;
+  font-size: 15px;
+}
+
+.password-modal-heading > button {
+  width: 27px;
+  height: 27px;
+  border: 0;
+  border-radius: 6px;
+  background: #f5f2f0;
+  color: #514b50;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.password-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.password-modal .settings-field input {
+  height: 37px;
+}
+
+.password-modal-message {
+  margin: 0;
+  color: #8b627d;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.password-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 5px;
+}
+
+.password-cancel-button {
+  padding: 9px 13px;
+  border: 1px solid #ded9d5;
+  border-radius: 7px;
+  background: #fff;
+  color: #514b50;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 650px) {
+  .system-settings-page {
+    max-width: 100%;
+  }
+
+  .settings-general-grid,
+  .platform-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .active-session-box {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .session-actions {
+    width: 100%;
+  }
+
+  .session-actions button {
+    flex: 1;
+  }
+
+  .settings-save-area {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

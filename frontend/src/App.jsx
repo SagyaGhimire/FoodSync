@@ -9,6 +9,9 @@ import RecipientOrganisationManagement from "./pages/admin/RecipientOrganisation
 import DonationManagement from "./pages/admin/DonationManagement";
 import ReportsAnalytics from "./pages/admin/ReportsAnalytics";
 import ActivityLogs from "./pages/admin/ActivityLogs";
+import Notifications from "./pages/admin/Notifications";
+import Settings from "./pages/admin/Settings";
+import AdminProfile from "./pages/admin/AdminProfile";
 function App() {
   return (
     <BrowserRouter>
@@ -28,6 +31,9 @@ function App() {
           <Route path="donations" element={<DonationManagement />} />
           <Route path="reports" element={<ReportsAnalytics />} />
           <Route path="activity-logs" element={<ActivityLogs />} />
+          <Route path="notifications" element={<Notifications />} />
+          <Route path="settings" element={<Settings />} />  
+          <Route path="profile" element={<AdminProfile />} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

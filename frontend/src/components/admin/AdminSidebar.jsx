@@ -9,7 +9,12 @@ const menuItems = [
   { name: 'Donations', path: '/admin/donations', icon: '♧' },
   { name: 'Reports & Analytics', path: '/admin/reports', icon: '▥' },
   { name: 'Activity Logs', path: '/admin/activity-logs', icon: '◷' },
-  { name: 'Notifications', path: '/admin/notifications', icon: '♧', notification: true },
+  {
+    name: 'Notifications',
+    path: '/admin/notifications',
+    icon: '♧',
+    notification: true,
+  },
   { name: 'Settings', path: '/admin/settings', icon: '⚙' },
 ]
 
@@ -35,6 +40,7 @@ function AdminSidebar() {
           >
             <span className="nav-icon">{item.icon}</span>
             <span>{item.name}</span>
+
             {item.notification && (
               <span className="notification-count">4</span>
             )}
@@ -43,13 +49,20 @@ function AdminSidebar() {
       </nav>
 
       <div className="admin-sidebar-bottom">
-        <div className="admin-profile">
-          <div className="admin-avatar">SG</div>
-          <div className="admin-profile-info">
-            <strong>Sagya Ghimire</strong>
-            <span>System Administrator</span>
+        <NavLink
+          to="/admin/profile"
+          className={({ isActive }) =>
+            `admin-sidebar-profile-link ${isActive ? 'active' : ''}`
+          }
+        >
+          <div className="admin-profile">
+            <div className="admin-avatar">SG</div>
+            <div className="admin-profile-info">
+              <strong>Sagya Ghimire</strong>
+              <span>System Administrator</span>
+            </div>
           </div>
-        </div>
+        </NavLink>
 
         <button
           type="button"

@@ -120,6 +120,36 @@
   border-top: 1px solid rgba(255, 255, 255, 0.17);
 }
 
+.admin-sidebar-profile-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 7px;
+  transition: background 0.2s ease;
+}
+
+.admin-sidebar-profile-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.admin-sidebar-profile-link.active {
+  background: #e9c96d;
+  color: #3c2936;
+}
+
+.admin-sidebar-profile-link.active .admin-profile {
+  border-top-color: transparent;
+}
+
+.admin-sidebar-profile-link.active .admin-profile-info span {
+  color: #66505f;
+}
+
+.admin-sidebar-profile-link.active .admin-avatar {
+  background: #ffffff;
+  color: #633d59;
+}
+
 .admin-avatar,
 .header-avatar {
   width: 34px;
