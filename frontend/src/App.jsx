@@ -1,17 +1,23 @@
 
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
+
 import LoginPage from './pages/auth/LoginPage'
+
 import AdminLayout from './layouts/AdminLayout'
 import AdminDashboard from './pages/admin/AdminDashboard'
-import UserManagement from "./pages/admin/UserManagement";  
-import RestaurantManagement from "./pages/admin/RestaurantManagement";
-import RecipientOrganisationManagement from "./pages/admin/RecipientOrganisationManagement";
-import DonationManagement from "./pages/admin/DonationManagement";
-import ReportsAnalytics from "./pages/admin/ReportsAnalytics";
-import ActivityLogs from "./pages/admin/ActivityLogs";
-import Notifications from "./pages/admin/Notifications";
-import Settings from "./pages/admin/Settings";
-import AdminProfile from "./pages/admin/AdminProfile";
+import UserManagement from './pages/admin/UserManagement'
+import RestaurantManagement from './pages/admin/RestaurantManagement'
+import RecipientOrganisationManagement from './pages/admin/RecipientOrganisationManagement'
+import DonationManagement from './pages/admin/DonationManagement'
+import ReportsAnalytics from './pages/admin/ReportsAnalytics'
+import ActivityLogs from './pages/admin/ActivityLogs'
+import Notifications from './pages/admin/Notifications'
+import Settings from './pages/admin/Settings'
+import AdminProfile from './pages/admin/AdminProfile'
+
+import OrganizationLayout from './layouts/OrganizationLayout'
+import OrganizationDashboard from './pages/organization/OrganizationDashboard'
+
 function App() {
   return (
     <BrowserRouter>
@@ -20,10 +26,7 @@ function App() {
         <Route path="/login" element={<LoginPage />} />
 
         <Route path="/admin" element={<AdminLayout />}>
-          <Route
-            index
-            element={<Navigate to="dashboard" replace />}
-          />
+          <Route index element={<Navigate to="dashboard" replace />} />
           <Route path="dashboard" element={<AdminDashboard />} />
           <Route path="users" element={<UserManagement />} />
           <Route path="restaurants" element={<RestaurantManagement />} />
@@ -32,9 +35,15 @@ function App() {
           <Route path="reports" element={<ReportsAnalytics />} />
           <Route path="activity-logs" element={<ActivityLogs />} />
           <Route path="notifications" element={<Notifications />} />
-          <Route path="settings" element={<Settings />} />  
+          <Route path="settings" element={<Settings />} />
           <Route path="profile" element={<AdminProfile />} />
         </Route>
+
+        <Route path="/organization" element={<OrganizationLayout />}>
+          <Route index element={<Navigate to="dashboard" replace />} />
+          <Route path="dashboard" element={<OrganizationDashboard />} />
+        </Route>
+
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
