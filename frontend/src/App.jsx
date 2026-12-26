@@ -17,6 +17,9 @@ import AdminProfile from './pages/admin/AdminProfile'
 
 import OrganizationLayout from './layouts/OrganizationLayout'
 import OrganizationDashboard from './pages/organization/OrganizationDashboard'
+import DonationRequests from './pages/organization/DonationRequests'
+import DonationRequestDetails from './pages/organization/DonationRequestDetails'
+import ReceivedDonations from './pages/organization/ReceivedDonations'
 
 function App() {
   return (
@@ -42,6 +45,9 @@ function App() {
         <Route path="/organization" element={<OrganizationLayout />}>
           <Route index element={<Navigate to="dashboard" replace />} />
           <Route path="dashboard" element={<OrganizationDashboard />} />
+          <Route path="donation-requests" element={<DonationRequests />} />
+          <Route path="donation-requests/:id" element={<DonationRequestDetails />} />
+          <Route path="donations" element={<ReceivedDonations />} />
         </Route>
 
         <Route path="*" element={<Navigate to="/" replace />} />

@@ -5,7 +5,7 @@ const menuItems = [
   { name: "Dashboard", path: "/organization/dashboard", icon: "▦" },
   {
     name: "Donation Requests",
-    path: "/organization/requests",
+    path: "/organization/donation-requests",
     icon: "♧",
     notification: true,
   },
