@@ -21,6 +21,7 @@ import DonationRequests from './pages/organization/DonationRequests'
 import DonationRequestDetails from './pages/organization/DonationRequestDetails'
 import ReceivedDonations from './pages/organization/ReceivedDonations'
 import FoodRequirements from './pages/organization/FoodRequirements'
+import CapacityManagement from './pages/organization/CapacityManagement'
 
 function App() {
   return (
@@ -50,6 +51,7 @@ function App() {
           <Route path="donation-requests/:id" element={<DonationRequestDetails />} />
           <Route path="donations" element={<ReceivedDonations />} />
           <Route path="requirements" element={<FoodRequirements />} />
+          <Route path="capacity" element={<CapacityManagement />} />
         </Route>
 
         <Route path="*" element={<Navigate to="/" replace />} />
